@@ -1,0 +1,7 @@
+PO_Number,Vendor,Material,Quantity,Amount,Goods_Receipt_Status,Invoice_Status,Payment_Status
+4500000010,Tata Steel,Steel Rods,50,50000,Completed,Completed,Paid
+4500000011,Reliance Cement,Cement Bags,200,40000,Completed,Pending,Unpaid
+4500000012,HP Lubricants,Engine Oil,30,15000,Pending,Pending,Unpaid
+4500000013,Bajaj Electricals,Wires,100,25000,Completed,Completed,Paid
+4500000014,Asian Paints,Paint Buckets,40,18000,Completed,Pending,Unpaid
+4500000015,LG Electronics,Monitor Screens,10,120000,Pending,Pending,Unpaid
